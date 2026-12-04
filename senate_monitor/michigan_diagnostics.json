@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-04T09:51:41.963891+00:00",
+  "checked_at": "2026-12-04T18:31:59.071864+00:00",
   "status": "source_discovery_only",
   "counties": [
     {
@@ -24,10 +24,7 @@
       "county": "Oakland",
       "url": "https://www.michigan.gov/sos/elections/election-results-and-data/candidate-listings-and-election-results-by-county",
       "verified_vote_feed": false,
-      "http_status": 200,
-      "content_type": "text/html; charset=utf-8",
-      "final_url": "https://www.michigan.gov/sos/elections/election-results-and-data/candidate-listings-and-election-results-by-county",
-      "note": "Page accessible, not a verified machine-readable election feed"
+      "error": "HTTPSConnectionPool(host='www.michigan.gov', port=443): Read timed out. (read timeout=25)"
     },
     {
       "county": "Macomb",
