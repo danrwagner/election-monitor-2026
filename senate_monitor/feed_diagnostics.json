@@ -1,5 +1,5 @@
 {
-  "checked_at": "2027-01-02T02:58:55.932625+00:00",
+  "checked_at": "2027-01-02T09:59:40.232768+00:00",
   "status": "schema_discovery_only",
   "checks": [
     {
@@ -57,8 +57,8 @@
       "provider": "civicapi",
       "url": "https://civicapi.org/api/v2/races",
       "params": {},
-      "http_status": 522,
-      "content_type": "text/html; charset=UTF-8",
+      "http_status": 503,
+      "content_type": "text/html",
       "error": "HTTP error; no data imported"
     },
     {
